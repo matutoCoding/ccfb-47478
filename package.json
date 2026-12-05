@@ -1,0 +1,21 @@
+{
+  "name": "jianzhi-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "剪纸折叠刻剪与展开预览系统 — TypeScript + WebGL2,自写折叠映射与透光,IndexedDB 存储",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}
