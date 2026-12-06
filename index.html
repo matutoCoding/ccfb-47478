@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="非遗剪纸工作室：浏览器里的折叠刻剪、实时展开、断连细桥检查与逆光透光预览（TypeScript + WebGL2）" />
+    <title>折剪工坊 · 非遗剪纸折叠刻剪系统</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8201f'/%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='white' font-family='serif' font-weight='bold'%3E剪%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#/cut">
+        <span class="brand-mark">剪</span>
+        <span>
+          <span class="brand-title">折剪工坊</span><br />
+          <span class="brand-sub">非遗剪纸 · 折叠刻剪与展开预览</span>
+        </span>
+      </a>
+      <nav class="mainnav" id="mainnav">
+        <a class="nav-link" data-route="#/paper" href="#/paper">纸样</a>
+        <a class="nav-link" data-route="#/fold" href="#/fold">折法</a>
+        <a class="nav-link" data-route="#/cut" href="#/cut">刻剪</a>
+        <a class="nav-link" data-route="#/preview" href="#/preview">展开预览</a>
+        <a class="nav-link" data-route="#/gallery" href="#/gallery">作品库</a>
+        <a class="nav-link" data-route="#/learn" href="#/learn">教学</a>
+      </nav>
+      <div class="topbar-right">
+        <span class="work-chip" id="workChip" title="当前编辑作品"></span>
+        <span class="save-state" id="saveState"><span class="save-dot"></span><span id="saveText">已保存</span></span>
+      </div>
+    </header>
+    <main class="view" id="view"></main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
